@@ -12,3 +12,27 @@
 .tile-six{background-image:linear-gradient(0deg,#07172fdd,#07172f22),url('assets/brand-advertising.jpg')}
 .value-panel{background:linear-gradient(0deg,#07172feF,#07172f99),url('assets/audio-studio.jpg') center/cover}
 @media(max-width:850px){.hero-art{background-size:cover}}
+
+/* News and publishing dashboard */
+.news-intro{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:35px}
+.news-intro h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.5px;margin:0;color:var(--navy)}
+.news-intro h2 span{color:var(--gold)}
+.news-intro>p{max-width:470px;color:var(--muted);font-size:14px}
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.news-card{background:#fff;border:1px solid #e6e9ef;box-shadow:0 8px 28px #07172f0a;overflow:hidden}
+.news-image{display:block;width:100%;height:230px;object-fit:cover;background:#eef1f5}
+.news-card-content{padding:25px}
+.news-meta{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#a47b30;font-weight:800}
+.news-card h3{font-size:20px;color:var(--navy);margin:8px 0 12px}
+.news-excerpt,.news-body{font-size:14px;color:var(--muted);white-space:pre-line}
+.news-details{margin-top:16px}
+.news-details summary{cursor:pointer;color:#9a762f;font-size:12px;font-weight:800}
+.news-empty{grid-column:1/-1;padding:35px;background:#f6f7f9;text-align:center;color:var(--muted)}
+.admin-page{min-height:100vh;background:linear-gradient(120deg,#07172f,#15375f);display:grid;place-items:center;padding:25px}
+.admin-panel{max-width:620px;background:#fff;padding:45px;border-radius:8px;text-align:center;box-shadow:0 20px 60px #0003}
+.admin-panel h1{color:var(--navy);font-size:clamp(30px,5vw,44px)}
+.admin-panel h1 span{color:#b98c35}
+.admin-panel>p:not(.eyebrow){color:var(--muted)}
+.admin-note{font-size:13px;line-height:1.8;background:#f6f7f9;padding:16px;margin:25px 0}
+.admin-back{display:inline-block;margin-top:12px;color:#9a762f;font-size:13px;font-weight:700}
+@media(max-width:650px){.news-intro{display:block}.news-grid{grid-template-columns:1fr}.admin-panel{padding:30px 22px}}
